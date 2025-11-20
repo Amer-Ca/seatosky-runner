@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+geopy
+pydantic
+python-multipart
+requests
